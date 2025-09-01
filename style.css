@@ -1,0 +1,382 @@
+
+
+.foto-kepsek {
+  background: #0d6efd; /* biru bootstrap */
+  border-radius: 20px;
+  padding: 20px;
+  display: inline-block;
+}
+
+.foto-kepsek img {
+  border-radius: 10px;
+  max-height: 350px;
+  object-fit: cover;
+}
+
+.container h4 span {
+  color: #0d6efd;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9fafc;
+}
+
+.stat-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 30px 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+}
+
+.stat-card i {
+  font-size: 45px;
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.stat-card h4 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.stat-card p {
+  margin: 0;
+  color: #666;
+  font-size: 15px;
+}
+
+h2.section-title {
+  font-weight: 700;
+  color: #0d6efd;
+  margin-bottom: 40px;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f5f6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Bagian Konsentrasi Keahlian */
+.konsentrasi {
+  text-align: center;
+  padding: 50px 20px;
+  position: relative;
+}
+
+.konsentrasi h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.konsentrasi h2 span {
+  color: #2b6cb0; /* warna biru */
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  width: 100%;
+  max-width: 280px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+}
+
+.card img {
+  max-width: 80px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin: 10px 0 5px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.konsentrasi {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.konsentrasi h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.konsentrasi h2 span {
+  color: #2a74e4;
+}
+
+.konsentrasi .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  justify-items: center;
+}
+
+.konsentrasi .card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.konsentrasi .card:hover {
+  transform: translateY(-5px);
+}
+
+/* LOGO biar pas di tengah */
+.konsentrasi .card img {
+  display: block;
+  margin: 0 auto 15px;
+  max-width: 100px;
+}
+
+.konsentrasi .card h3 {
+  margin: 10px 0 5px;
+  font-size: 20px;
+}
+
+.konsentrasi .card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Supaya baris kedua (2 card) tetap di tengah */
+.konsentrasi .grid > .card:nth-child(4),
+.konsentrasi .grid > .card:nth-child(5) {
+  justify-self: center;
+}
+
+.konsentrasi {
+    padding: 60px 20px;
+    background: none; /* hapus warna putih */
+    color: #000;
+}
+
+.konsentrasi .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* kartu lebih lebar */
+    gap: 40px; /* jarak antar kartu lebih besar */
+}
+
+.konsentrasi .card {
+    background: none; /* hapus warna putih */
+    padding: 30px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: none; /* hilangkan bayangan */
+    transition: transform 0.3s;
+}
+
+.konsentrasi .card img {
+    width: 180px; /* gambar lebih besar */
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.konsentrasi .card h3 {
+    font-size: 2rem; /* judul lebih besar */
+    margin-bottom: 15px;
+}
+
+.konsentrasi .card p {
+    font-size: 1.3rem; /* deskripsi lebih besar */
+    line-height: 1.5;
+}
+
+.konsentrasi .card:hover {
+    transform: translateY(-15px); /* efek hover lebih terasa */
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f6f8f9;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    color: #2a74d6;
+}
+
+p.subtext {
+    color: #333;
+    margin-bottom: 40px;
+    max-width: 600px;
+}
+
+.news-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    flex: 1 1 48%;
+    padding: 0 0 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.date {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin: 0 0 15px;
+    color: #222;
+}
+
+.read-more {
+    color: #0077cc;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.read-more::after {
+    content: ' ⟶';
+}
+
+.btn-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.btn {
+    background-color: #2a74d6;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #1a5db5;
+}
+
+@media (max-width: 768px) {
+    .news-grid {
+        flex-direction: column;
+    }
+}
+
+.news-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.news-grid .card {
+  flex: 1 1 45%;  /* 2 kartu per baris dengan jarak */
+  max-width: 600px; /* batas maksimal lebar card */
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.news-grid .card img {
+  width: 100%;  /* gambar mengisi lebar container */
+  height: auto; /* menjaga proporsi gambar */
+  display: block;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.news-grid .card-content {
+  padding: 15px 20px;
+}
+
+.news-grid .date {
+  font-size: 0.875rem;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.news-grid h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.news-grid .read-more {
+  font-weight: 500;
+  color: #1D4ED8; /* warna biru */
+  text-decoration: none;
+}
+
+.news-grid .read-more:hover {
+  text-decoration: underline;
+}
